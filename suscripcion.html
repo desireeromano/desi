@@ -153,6 +153,8 @@
   .gracias{display:none;text-align:center;padding:12px 0;}
   .gracias h2{margin-bottom:12px;}
   .gracias p{margin:0;color:#3a3a3a;}
+  .gracias .btn-guia{text-decoration:none;text-align:center;margin-top:24px}
+  .gracias .fine{margin-top:14px}
   .is-sent .form-fields{display:none;}
   .is-sent .gracias{display:block;}
 
@@ -238,7 +240,7 @@
 
       <div class="form-fields">
         <h2>Sumate a las viníferas</h2>
-        <p class="sub">Dejame tu nombre y tu mail. El resto te llega con un vinito incluido para descorchar.</p>
+        <p class="sub">Dejame tu nombre y tu mail. Te abro la guía gratis «Primero, preguntame a mí» y el resto te llega con un vinito incluido para descorchar.</p>
      <form id="form-suscripcion" action="https://assets.mailerlite.com/jsonp/912979/forms/202414783843009636/subscribe" method="post" target="ml-iframe">
 
           <div class="field">
@@ -255,7 +257,7 @@
           <input type="hidden" name="ml-submit" value="1">
           <input type="hidden" name="anticsrf" value="true">
 
-          <button class="btn" type="submit" id="btn-enviar">Quiero recibirlo</button>
+          <button class="btn" type="submit" id="btn-enviar">Quiero la guía</button>
           <p class="error" id="msg-error" role="alert">Algo falló. Probá de nuevo o escribime por Instagram.</p>
           <p class="fine">Sin spam, solo vino y estrategia. Podés abandonar la viña cuando quieras.</p>
         </form>
@@ -264,7 +266,9 @@
       <!-- Mensaje de éxito -->
       <div class="gracias" id="gracias" role="status" aria-live="polite">
         <h2>¡Salud, vinífera!</h2>
-        <p>Ya estás adentro. Revisá tu bandeja de entrada (y la carpeta de promociones o spam) por si hay que confirmar tu suscripción.</p>
+        <p>Ya estás adentro. Tu guía está lista acá abajo. Revisá también tu bandeja de entrada (y la carpeta de promociones o spam) por si hay que confirmar tu suscripción.</p>
+        <a class="btn btn-guia" href="guia-descargable.html" target="_blank" rel="noopener">Abrir la guía</a>
+        <p class="fine">Dentro de la guía, el botón «Guardar como PDF» te la deja para descargar.</p>
       </div>
 
       <iframe name="ml-iframe" id="ml-iframe" class="sr-only" title="Respuesta del formulario" tabindex="-1" aria-hidden="true"></iframe>
