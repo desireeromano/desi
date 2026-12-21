@@ -10,14 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#f3e1eb;
-    --cream-deep:#e3ddcf;
-    --charcoal:#2C2C2C;
-    --coral:#FB6376;
-    --coral-deep:#e14f62;
-    --wine:#6B2737;
-    --wine-deep:#551e2b;
-    --white:#FFFFFF;
+    /* Paleta de marca Desiromano */
+    --merlot:#611D35; --pulpa:#C42F29; --frutos:#C21F4B; --oliva:#826A33; --queso:#677174; --almendra:#D6C6B7; --durazno:#D6A17A; --caramelo:#BC7752; --nuez:#8D5623; --cacao:#2A1A14; --merengue:#F6EBD8;
+    /* Nombres originales con la paleta nueva */
+    --cream:var(--merengue); --cream-deep:var(--almendra); --charcoal:var(--cacao); --coral:var(--frutos); --coral-deep:#A01A3E; --wine:var(--merlot); --wine-deep:#4A1527; --white:#FFFFFF;
     --serif:'Cormorant Garamond', serif;
     --sans:'TT Hoves','Jost',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   }
@@ -39,7 +35,7 @@
   .wrap{max-width:760px;margin:0 auto;padding:0 28px;}
 
   /* ---------- Header ---------- */
-  header{padding:26px 0;border-bottom:1px solid rgba(107,39,55,0.12);}
+  header{padding:26px 0;border-bottom:1px solid rgba(97,29,53,0.12);}
   header .wrap{display:flex;align-items:center;justify-content:space-between;max-width:920px;}
   .brand-word{
     font-family:var(--sans);
@@ -83,7 +79,7 @@
     margin:0 0 28px;
     letter-spacing:-0.01em;
   }
-  .hero-lead{font-size:19px;color:#4a4a4a;max-width:600px;margin:0 auto;}
+  .hero-lead{font-size:19px;color:#4a3a33;max-width:600px;margin:0 auto;}
 
   /* ---------- Formulario ---------- */
   .form-card{
@@ -91,7 +87,7 @@
     border-radius:20px;
     padding:44px 36px;
     margin:40px 0 0;
-    box-shadow:0 18px 40px -24px rgba(107,39,55,.35);
+    box-shadow:0 18px 40px -24px rgba(97,29,53,.35);
   }
   .form-card h2{
     font-family:var(--serif);
@@ -102,7 +98,7 @@
     margin:0 0 8px;
     text-align:center;
   }
-  .form-card .sub{text-align:center;color:#4a4a4a;margin:0 0 28px;font-size:16px;}
+  .form-card .sub{text-align:center;color:#4a3a33;margin:0 0 28px;font-size:16px;}
 
   .field{margin:0 0 18px;}
   .field label{
@@ -125,7 +121,7 @@
     padding:15px 18px;
     transition:border-color .2s ease,background .2s ease;
   }
-  .field input::placeholder{color:#8a7a80;}
+  .field input::placeholder{color:#7a6a62;}
   .field input:focus{outline:none;border-color:var(--coral);background:var(--white);}
   .field input:focus-visible{outline:2px solid var(--wine);outline-offset:2px;}
 
@@ -133,7 +129,7 @@
     display:block;
     width:100%;
     background:var(--coral);
-    color:#4a1b28;
+    color:#fff;
     font-family:var(--sans);
     font-weight:600;
     font-size:16px;
@@ -143,16 +139,16 @@
     padding:17px 34px;
     border-radius:999px;
     transition:transform .18s ease,background .18s ease;
-    box-shadow:0 10px 24px -10px rgba(251,99,118,.55);
+    box-shadow:0 10px 24px -10px rgba(194,31,77,.55);
     margin-top:8px;
   }
   .btn:hover{transform:translateY(-2px);background:var(--coral-deep);}
   .btn:disabled{opacity:.6;cursor:wait;transform:none;}
-  .fine{margin:16px 0 0;font-size:13px;color:#7a6a70;text-align:center;line-height:1.5;}
+  .fine{margin:16px 0 0;font-size:13px;color:#6b5a52;text-align:center;line-height:1.5;}
 
   .gracias{display:none;text-align:center;padding:12px 0;}
   .gracias h2{margin-bottom:12px;}
-  .gracias p{margin:0;color:#3a3a3a;}
+  .gracias p{margin:0;color:#3a2a24;}
   .gracias .btn-guia{text-decoration:none;text-align:center;margin-top:24px}
   .gracias .fine{margin-top:14px}
   .is-sent .form-fields{display:none;}
@@ -167,7 +163,7 @@
     font-size:13px;
     letter-spacing:.24em;
     text-transform:uppercase;
-    color:var(--coral);
+    color:var(--durazno);
     font-weight:600;
     margin:0 0 26px;
   }
@@ -175,7 +171,7 @@
   .feature-grid li{display:flex;gap:12px;align-items:flex-start;color:var(--cream);font-size:16px;line-height:1.45;}
   .feature-grid .ico{
     flex:none;width:30px;height:30px;border-radius:50%;
-    background:rgba(251,99,118,.18);color:var(--coral);
+    background:var(--merengue);color:var(--merlot);
     display:flex;align-items:center;justify-content:center;
     font-family:var(--serif);font-weight:700;font-size:15px;
   }
@@ -198,7 +194,7 @@
   footer .tagline{font-family:var(--serif);font-style:italic;color:var(--wine);font-size:18px;}
   footer .links{margin-top:18px;font-size:14px;}
   footer .links a{color:var(--wine);margin:0 10px;}
-  footer .legal{margin-top:22px;font-size:12px;color:#8a7a80;letter-spacing:.03em;}
+  footer .legal{margin-top:22px;font-size:12px;color:#7a6a62;letter-spacing:.03em;}
 
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 
@@ -213,6 +209,24 @@
     html{scroll-behavior:auto;}
     .btn{transition:none;}
   }
+
+  /* Variantes de paleta */
+  .hero{background:var(--queso);padding-bottom:72px;}
+  .hero .eyebrow{color:var(--durazno);}
+  .hero h1{color:var(--merengue);}
+  .hero h1+h1{color:var(--almendra);font-style:italic;}
+  .hero .hero-lead{color:var(--merengue);}
+  .form-card{background:var(--merengue);border-top:6px solid var(--frutos);margin-top:-36px;position:relative;}
+  .field input{background:var(--almendra);}
+  .field input:focus{background:var(--white);border-color:var(--frutos);}
+  .gracias h2{color:var(--oliva);}
+  .features{background:var(--merlot);}
+  .feature-grid li:nth-child(even) .ico{background:var(--durazno);color:var(--cacao);}
+  .features-note{color:var(--almendra);}
+  .pull-quote{color:var(--oliva);}
+  footer{background:var(--almendra);margin-top:56px;}
+  footer .tagline{color:var(--merlot);}
+  header{background:var(--merengue);}
 </style>
 </head>
 <body>
@@ -229,8 +243,8 @@
     <div class="wrap">
       <p class="eyebrow">Gu+IA para viníferas</p>
       <h1>Sos una Mujer del Vino</h1> 
-      <h1>¿Y sentís que estás compitiendo con el el Chat GPT?</h1>
-      <p class="hero-lead"> Suscribite y recibí esté email para sommes y viníferas. Armá la base para la comunicación de tu negocio del vino, atraé clientes que te elijan por tu historia y criterio, y hacé que piensen en vos antes de preguntarle a la IA.</p>
+      <h1>¿Y sentís que estás compitiendo con ChatGPT?</h1>
+      <p class="hero-lead"> Suscribite y recibí este email para sommes y viníferas. Armá la base para la comunicación de tu negocio del vino, atraé clientes que te elijan por tu historia y criterio, y hacé que te recuerden y piensen en vos antes de preguntarle a la IA.</p>
     </div>
   </div>
 
@@ -241,7 +255,7 @@
 
       <div class="form-fields">
         <h2>Sumate a la comunidad de viníferas</h2>
-        <p class="sub">Dejame tu nombre y tu mail. Te abro la guía gratis «Usá la IA en tu negocio del VINO» te llega con un vinito incluido para descorchar, cada semana.</p>
+        <p class="sub">Dejame tu nombre y tu mail. Te abro la guía gratis «Usá la IA en tu negocio del VINO» y cada semana te llega un mail con un vinito incluido para descorchar.</p>
      <form id="form-suscripcion" action="https://assets.mailerlite.com/jsonp/912979/forms/202414783843009636/subscribe" method="post" target="ml-iframe">
 
           <div class="field">
@@ -339,5 +353,7 @@
   });
 })();
 </script>
+</body>
+</html>
 </body>
 </html>
