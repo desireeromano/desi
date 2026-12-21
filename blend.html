@@ -7,13 +7,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-  :root { --crema:#FAF6F0; --grafito:#2C2C2C; --borgona:#66273b; --rosa:#fb6376; --arena:#E8DDD0; --gris:#888; }
+  :root {
+    /* Paleta de marca Desiromano */
+    --merlot:#611D35; --pulpa:#C42F29; --frutos:#C21F4B; --oliva:#826A33; --queso:#677174; --almendra:#D6C6B7; --durazno:#D6A17A; --caramelo:#BC7752; --nuez:#8D5623; --cacao:#2A1A14; --merengue:#F6EBD8;
+    /* Nombres originales del archivo, con la paleta nueva */
+    --crema:var(--merengue); --grafito:var(--cacao); --borgona:var(--merlot); --rosa:var(--frutos); --arena:var(--almendra); --gris:#6b5a52;
+  }
   body { font-family:'Inter',sans-serif; background:var(--crema); color:var(--grafito); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:100%; color-scheme:light; padding:2.5rem 1.5rem 4rem; }
   .form-wrap { max-width:640px; margin:0 auto; }
 
   .intro { margin-bottom:2.5rem; padding-bottom:2rem; border-bottom:1px solid var(--arena); }
   .intro-eyebrow { font-size:0.65rem; font-weight:500; letter-spacing:0.25em; text-transform:uppercase; color:var(--borgona); margin-bottom:1.25rem; display:block; }
-  .intro p { font-size:0.95rem; font-weight:300; line-height:1.85; color:#555; margin-bottom:0.85rem; }
+  .intro p { font-size:0.95rem; font-weight:300; line-height:1.85; color:#4a3a33; margin-bottom:0.85rem; }
   .intro p:last-child { margin-bottom:0; }
 
   .field-group { margin-bottom:1.25rem; }
@@ -26,7 +31,7 @@
     padding:11px 14px; outline:none; transition:border-color 0.2s;
     -webkit-appearance:none; appearance:none;
   }
-  input:focus, textarea:focus { border-color:var(--borgona); box-shadow:0 0 0 2px rgba(102,39,59,0.08); }
+  input:focus, textarea:focus { border-color:var(--borgona); box-shadow:0 0 0 2px rgba(97,29,53,0.08); }
   input::placeholder, textarea::placeholder { color:#bbb; font-weight:300; }
   textarea { resize:none; min-height:80px; line-height:1.65; }
 
@@ -40,7 +45,7 @@
   .chip { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border:1px solid var(--arena); background:#fff; cursor:pointer; font-family:'Inter',sans-serif; font-size:0.8rem; font-weight:400; color:var(--grafito); transition:border-color 0.15s,background 0.15s,color 0.15s; user-select:none; -webkit-user-select:none; }
   .chip-dot { width:7px; height:7px; border-radius:50%; border:1.5px solid var(--arena); flex-shrink:0; transition:background 0.15s,border-color 0.15s; }
   .chip:hover { border-color:var(--borgona); color:var(--borgona); }
-  .chip.active { border-color:var(--borgona); background:rgba(102,39,59,0.06); color:var(--borgona); }
+  .chip.active { border-color:var(--borgona); background:rgba(97,29,53,0.06); color:var(--borgona); }
   .chip.active .chip-dot { background:var(--borgona); border-color:var(--borgona); }
 
   .otro-field { display:none; margin-top:10px; }
@@ -48,11 +53,11 @@
 
   .submit-area { margin-top:2rem; display:flex; align-items:center; gap:1.25rem; flex-wrap:wrap; }
   .btn-submit { font-family:'Inter',sans-serif; font-size:0.75rem; font-weight:500; letter-spacing:0.15em; text-transform:uppercase; background:var(--borgona); color:var(--crema); border:none; padding:14px 2.5rem; cursor:pointer; transition:background 0.2s; -webkit-appearance:none; }
-  .btn-submit:hover { background:#4e1f2d; }
+  .btn-submit:hover { background:#4A1527; }
   .btn-submit:disabled { background:#aaa; cursor:not-allowed; }
   .submit-note { font-size:0.78rem; font-weight:300; color:var(--gris); }
 
-  .success { display:none; padding:1.5rem 1.75rem; border-left:3px solid var(--borgona); background:rgba(102,39,59,0.05); margin-top:1.5rem; }
+  .success { display:none; padding:1.5rem 1.75rem; border-left:3px solid var(--borgona); background:rgba(97,29,53,0.05); margin-top:1.5rem; }
   .success.visible { display:block; }
   .success p { font-family:'Cormorant Garamond',serif; font-size:1.1rem; font-style:italic; color:var(--grafito); line-height:1.65; }
 
@@ -64,6 +69,27 @@
     .two-col { grid-template-columns:1fr; gap:0; }
     .chips-grid { gap:6px; }
   }
+
+  /* Variedad de paleta */
+  body { background: var(--queso); }
+  .intro { border-bottom-color: rgba(246,235,216,0.35); }
+  .intro-eyebrow { color: var(--durazno); }
+  .intro p { color: var(--merengue); }
+  .field-label, .intereses-label { color: var(--merengue); }
+  .field-optional, .intereses-hint, .submit-note { color: var(--almendra); }
+  .divider { background: rgba(246,235,216,0.35); }
+  input[type="text"], input[type="email"], textarea { background: var(--merengue); border-color: var(--almendra); }
+  input:focus, textarea:focus { border-color: var(--frutos); box-shadow: 0 0 0 2px rgba(194,31,77,0.25); }
+  .chip { background: var(--almendra); border-color: var(--almendra); }
+  .chip-dot { border-color: var(--oliva); }
+  .chip:hover { border-color: var(--merlot); color: var(--merlot); }
+  .chip.active { background: var(--oliva); border-color: var(--oliva); color: #fff; }
+  .chip.active .chip-dot { background: var(--merengue); border-color: var(--merengue); }
+  .btn-submit { background: var(--frutos); color: #fff; }
+  .btn-submit:hover { background: var(--merlot); }
+  .success { background: var(--merlot); border-left-color: var(--durazno); }
+  .success p { color: var(--merengue); }
+  .error-msg { color: var(--durazno); font-weight: 500; }
 </style>
 </head>
 <body>
