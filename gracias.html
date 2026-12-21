@@ -7,11 +7,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root { --crema:#FAF6F0; --grafito:#2C2C2C; --borgona:#66273b;--rosa: #fb6376; --arena:#E8DDD0; --gris:#888; --blanco: #ffffff}
+  :root {
+    /* Paleta de marca Desiromano */
+    --merlot:#611D35; --pulpa:#C42F29; --frutos:#C21F4B; --oliva:#826A33; --queso:#677174; --almendra:#D6C6B7; --durazno:#D6A17A; --caramelo:#BC7752; --nuez:#8D5623; --cacao:#2A1A14; --merengue:#F6EBD8;
+    /* Nombres originales con la paleta nueva */
+    --crema:var(--merengue); --grafito:var(--cacao); --borgona:var(--merlot); --rosa:var(--frutos); --arena:var(--almendra); --gris:#6b5a52; --blanco:#fff;
+  }
 
   body {
     font-family: 'Inter', sans-serif;
-    background:#888;
+    background:var(--queso); border-top:6px solid var(--frutos);
     color: var(--blanco);
     font-size: 16px;
     line-height: 1.6;
@@ -28,7 +33,7 @@
     font-weight: 500;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--crema);
+    color: var(--durazno);
     margin-bottom: 2rem;
     display: block;
   }
@@ -37,7 +42,8 @@
     width: 52px;
     height: 52px;
     border-radius: 50%;
-    border: 1.5px solid var(--arena);
+    border: 1.5px solid var(--merengue);
+    background: var(--merlot);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -49,7 +55,7 @@
     font-size: 2rem;
     font-weight: 300;
     font-style: italic;
-    color: var(--rosa);
+    color: var(--merengue);
     line-height: 1.25;
     margin-bottom: 1.25rem;
   }
@@ -62,7 +68,7 @@
     margin-bottom: 0.85rem;
   }
 
-  .divider { height: 1px; background: var(--arena); margin: 2rem 0; }
+  .divider { height: 1px; background: rgba(246,235,216,0.35); margin: 2rem 0; }
 
   .details-grid {
     display: grid;
@@ -76,7 +82,7 @@
     font-weight: 500;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--grafito);
+    color: var(--durazno);
     display: block;
     margin-bottom: 0.4rem;
   }
@@ -98,11 +104,14 @@
     font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--rosa);
+    color: var(--almendra);
+    border-bottom: 2px solid var(--frutos);
+    padding-bottom: 2px;
     text-decoration: none;
     margin-top: 0.25rem;
   }
-  .social-link:hover { color: var(--rosa); }
+  .social-link:hover { color: var(--durazno); }
+  ::selection { background: var(--frutos); color: #fff; }
 
   @media (max-width: 520px) {
     body { padding: 1.5rem 1rem 3rem; }
@@ -118,15 +127,15 @@
 
   <div class="icon-wrap">
     <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <circle cx="11" cy="11" r="10.25" stroke="#66273b" stroke-width="1.5"/>
-      <polyline points="6.5,11 9.5,14 15.5,8" stroke="#66273b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="11" cy="11" r="10.25" stroke="#F6EBD8" stroke-width="1.5"/>
+      <polyline points="6.5,11 9.5,14 15.5,8" stroke="#F6EBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
     </svg>
   </div>
 
-  <h1><span class="detail-label">Ya sos parte del círculo</span> <h1>Blend</h1>
+  <h1>Ya sos parte del círculo.</h1>
 
   <p class="body-text">Guardamos tus datos y tus intereses. Cuando abramos la nueva fecha de Blend Sin Etiquetas, vas a ser de las primeras en saberlo.</p>
-  <p class="body-text">Mientras tanto, seguimos construyendo el espacio. Gracias por sumar tu energía a esto.</p>
+  <p class="body-text">Mientras tanto, seguimos construyendo este espacio para que tu nombre se conozca y se recuerde. Gracias por sumar tu energía.</p>
 
   <div class="divider"></div>
 
@@ -143,9 +152,9 @@
 
   <div class="divider"></div>
 
-  <span class="detail-label">Seguinos</span>
+  <span class="detail-label">Seguí la conversación</span>
   <a href="https://www.instagram.com/blend.sinetiquetas/" class="social-link">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#66273b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F6EBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
       <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
