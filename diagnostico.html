@@ -127,23 +127,54 @@ footer .legal{margin-top:18px;font-size:12px;color:#7a6a62;letter-spacing:.03em}
 header .pill{display:none}
 }
 @media print{.no-print{display:none!important}.bloque,.res{break-inside:avoid}body{font-size:14px}section{padding-top:32px}}
+
+  /* Variedad de paleta */
+  body { background: var(--almendra); }
+  header { border-bottom-color: rgba(97,29,53,.2); }
+  .hero .by { color: var(--oliva); }
+  .wrap section:nth-of-type(4) .card, .wrap section:nth-of-type(6) .card { background: var(--merengue); }
+  .wrap section:nth-of-type(4) .card .af li, .wrap section:nth-of-type(6) .card .af li { background: var(--almendra); }
+  .wrap section:nth-of-type(4) .eyebrow, .wrap section:nth-of-type(4) small { color: var(--oliva); }
+  .wrap section:nth-of-type(6) small { color: var(--pulpa); }
+  .wrap section:nth-of-type(3) small, .wrap section:nth-of-type(1) .eyebrow { color: var(--frutos); }
+  .af li>b { background: var(--merlot); }
+  .wrap section:nth-of-type(4) .af li>b { background: var(--oliva); }
+  .wrap section:nth-of-type(6) .af li>b { background: var(--queso); }
+  /* bloques oscuros en distintos colores */
+  .wrap section:nth-of-type(5) .dark { background: var(--queso); }
+  .wrap section:nth-of-type(7) .dark { background: var(--oliva); }
+  .wrap section:nth-of-type(5) .dark .q, .wrap section:nth-of-type(5) .dark .af li>span strong, .wrap section:nth-of-type(5) .dark .sum label,
+  .wrap section:nth-of-type(7) .dark .q, .wrap section:nth-of-type(7) .dark .af li>span strong, .wrap section:nth-of-type(7) .dark .sum label,
+  .wrap section:nth-of-type(5) .dark small, .wrap section:nth-of-type(7) .dark small { color: var(--merengue); }
+  .wrap section:nth-of-type(5) .dark .af li>b, .wrap section:nth-of-type(7) .dark .af li>b { background: var(--merengue); color: var(--cacao); }
+  .wrap section:nth-of-type(2) .dark { background: var(--merlot); }
+  .wrap section:nth-of-type(9) .dark { background: var(--cacao); }
+  .wrap section:nth-of-type(9) .eyebrow { color: var(--durazno); }
+  .wrap section:nth-of-type(10) .card { background: var(--merengue); border-top: 6px solid var(--frutos); }
+  .scale li:nth-child(odd) { background: rgba(214,161,122,.18); }
+  .scale li:nth-child(even) { background: rgba(246,235,216,.12); }
+  .res:nth-of-type(2) header { background: var(--almendra); }
+  .res:nth-of-type(3) header { background: rgba(130,106,51,.22); }
+  .res:nth-of-type(4) header { background: rgba(103,113,116,.25); }
+  .res:nth-of-type(3) .pts { background: var(--oliva); }
+  .res:nth-of-type(4) .pts { background: var(--queso); }
 </style>
 </head>
 <body>
 
 <header class="no-print">
   <div class="wrap">
-    <span class="brand-word">Desi Romano <span>·</span> Estrategia&amp;Narrativa</span>
+    <span class="brand-word">Desi Romano <span>·</span> Comunicación para Mujeres del Vino</span>
     <button class="pill" onclick="window.print()">Guardar como PDF</button>
   </div>
 </header>
 
 <main>
 <div class="wrap hero">
-  <p class="eyebrow">Diagnóstico gratuito para mujeres del vino</p>
+  <p class="eyebrow">Diagnóstico gratuito para VINÍFERAS</p>
   <h1>¿Tu nombre pesa tanto como tu etiqueta?</h1>
-  <p class="lead">Una herramienta para revisar tu comunicación, reconocer dónde estás parada hoy y dar el próximo paso con dirección y presencia real.</p>
-  <p class="by">Desi Romano · Estrategia y narrativa</p>
+  <p class="lead">Revisá tu comunicación. Reconocé dónde estás parada hoy. Salí a dar el próximo paso: presencia real.</p>
+  <p class="by">Desi Romano · Comunicación para Mujeres del vino</p>
 </div>
 
 <div class="wrap">
